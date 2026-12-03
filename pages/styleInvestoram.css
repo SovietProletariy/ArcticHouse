@@ -1,0 +1,54 @@
+table tr:hover{
+    background-color: orange;
+    color: white;
+    transition: all 0.5s ease;
+    text-decoration: underline;
+}
+
+table{
+    margin-top: 50px;
+}
+
+h2{
+    text-align: center;
+    border: 1px solid black;
+}
+
+img{
+    width: 70%;
+}
+img:hover{
+    width: 100%;
+    transition: all 1.5s ease;
+}
+
+#budget{
+    font-size: xx-large;
+    border-spacing: 2.5px;
+}
+
+.result_str{
+    border: 2px solid black;
+    background-color: rgb(207, 0, 0);
+    color: white;
+}
+
+#budget th{
+    background-color: rgb(148, 148, 148);
+    color: white;
+    padding: 5px;
+    border: 1px solid black;
+}
+
+#budget td{
+    padding: 3px;
+}
+
+@media screen and (min-width: 0px) and (max-width: 768px){
+    table{
+        font-size: 5px;
+    }
+    #budget{
+        font-size: small;
+    }
+}

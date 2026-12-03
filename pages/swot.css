@@ -1,0 +1,76 @@
+body{
+    height: 1840px;
+    background: linear-gradient(to bottom right, rgb(255, 133, 133), rgb(97, 97, 255));
+    background-repeat: no-repeat;
+}
+
+table{
+    table-layout:inherit;
+    width: 100%;
+    border-spacing: 20px;
+}
+
+ul{
+    width: 85%;
+    background-color: white;
+    border-radius: 5px;
+    font-size: larger;
+}
+
+li{
+    padding: 15px;
+}
+
+ul li:hover{
+    color: white;
+    background-color: orange;
+    transition: all 0.25s ease;
+}
+
+h1{
+    color: white;
+    text-align: center;
+    margin-top: 50px;
+}
+
+th{
+    color: white;
+    text-decoration: underline;
+    font-size: larger;
+    background-color: rgb(81, 0, 179);
+    padding: 35px;
+    border-radius: 15px;
+    width: 25%;
+}
+
+th:hover{
+    background-color: rgb(5, 0, 139);
+    transition: all 1.8s ease;
+}
+tr:hover{
+    background-color: rgb(255, 255, 255);
+    transition: all 0.6s ease;
+}
+
+p{
+    background-color: rgb(0, 0, 136);
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    font-style: italic;
+}
+
+b{
+    color: white;
+    text-align: center;
+}
+
+@media screen and (min-width: 0px) and (max-width: 768px){
+    table th{
+        font-size: small;
+    }
+    table ul li{
+        font-size: x-small;
+    }
+}

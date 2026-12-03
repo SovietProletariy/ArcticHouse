@@ -1,0 +1,192 @@
+body{
+    height: 2000px;
+    background: linear-gradient(to bottom right, rgb(255, 133, 133), rgb(97, 97, 255));
+    background-repeat: no-repeat;
+}
+
+
+
+header{
+    position: absolute;
+    height: 70px;
+    left: 0px;
+    top: 0px;
+    width: 98.7%;
+    padding-left: 5px;
+    background-color: blue;
+}
+
+header button{
+    color: white;
+    background-color: rgb(19, 167, 167);
+    margin-left: 5px;
+    margin-bottom: 10px;
+    height: 50px;
+}
+
+header button:hover{
+    background-color: rgb(252, 185, 62);
+    transition: all 0.5s ease;
+}
+
+#first_article{
+    position: absolute;
+    width: 100%;
+    top: 60px;
+    left: 0px;
+}
+#first_article #main_image{
+    width: 100%;
+    height:700px;
+    filter: brightness(70%);
+}
+
+h1{
+    position: inherit;
+    text-align: center;
+    margin-left: 10px;
+    padding-top: 20px;
+    top: 10px;
+    color: white;
+}
+
+#first_article h2{
+    position: inherit;
+    top: 200px;
+    color: white;
+}
+
+#first_article ul{
+    font-size: x-large;
+    text-align: justify;
+    position: inherit;
+    color: white;
+    top: 230px;
+}
+
+#first_article ul li{
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+    margin-bottom: 25px;
+}
+
+#first_article ul li:hover{
+    background-color: rgb(0, 23, 85);
+    transition: all 1.8s ease;
+}
+
+article{
+    margin-bottom:140px;
+}
+
+#goals{
+    margin-top: 800px;
+}
+
+#goals table{
+    position: inherit;
+    color: white;
+}
+
+#goals th{
+    background-color: rgb(0, 29, 144);
+    font-size: larger;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+    text-align: justify;
+    border: 3px solid rgb(0, 0, 0);
+    border-radius: 1cm;
+    text-align: center;
+}
+
+#goals td{
+    border: 3px solid rgb(22, 0, 192);
+    padding: 15px;
+    border-radius: 0.5cm;
+    text-align: center;
+    font-size: x-large;
+}
+
+#goals td:hover{
+    transition: all 1s ease;
+    text-decoration: underline;
+    background-color: orange;
+}
+
+#culture{
+    background-image: url(images/culture_arctic.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+    height: 700px;
+    width: 100%;
+}
+
+#culture li{
+    color: white;
+    font-size: x-large;
+    margin-bottom: 30px;
+    max-width: 30%;
+    border-radius: 2cm;
+    padding: 10px;
+    border: 1px solid white;
+    text-align: center;
+    background-color: rgb(10, 0, 119);
+}
+
+#economy{
+    background-image: url(images/arctic_economy.jpg);
+    background-size: 100%;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+    background-repeat: no-repeat;
+    height: 700px;
+    width: 100%;
+    
+}
+
+#economy ul{
+    margin-left: 60%;
+    max-width: 30%;
+}
+#economy li{
+    color: white;
+    font-size: x-large;
+    margin-bottom: 30px;
+    border-radius: 2cm;
+    padding: 10px;
+    border: 1px solid white;
+    text-align: center;
+    background-color: rgb(10, 0, 119);
+}
+
+footer{
+    position: absolute;
+    width: 100%;
+    left: 0px;
+    top: 2800px;
+    height: 90px;
+    background-color: rgb(10, 0, 119);
+}
+
+footer h3{
+    color: white;
+    text-align: center;
+}
+
+@media screen and (min-width: 0px) and (max-width: 768px){
+    #first_article ul li{
+        font-size: medium;
+    }
+    #goals table th{
+        font-size: medium;
+    }
+    #goals table td{
+        font-size: medium;
+    }
+    #economy ul li{
+        font-size: smaller;
+        margin-bottom: 5px;
+    }
+    #culture ul li{
+        font-size: smaller;
+        margin-bottom: 5px;
+    }
+}
