@@ -16,6 +16,10 @@ const data = {
             name: "SWOT",
             desc: "swot"
         },
+        {
+            name: "Рынок",
+            desc: "market"
+        }
     ]
 };
 
